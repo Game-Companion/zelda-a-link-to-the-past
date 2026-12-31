@@ -1,6 +1,6 @@
 # Zelda: A Link to the Past
 
-A [Game Companion](https://game-companion.github.io/) for Zelda: A Link to the Past (Super Nintendo). Hearts, magic, rupees, and the items you own: touch one to take it in hand. A button fills the hearts; it is a cheat, off until you allow it.
+A [Game Companion](https://game-companion.github.io/) for Zelda: A Link to the Past (Super Nintendo). Hearts, magic, rupees, and the items you own: touch one to take it in hand. A button fills the hearts.
 
 ## Use it
 

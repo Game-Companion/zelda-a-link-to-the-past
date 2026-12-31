@@ -139,8 +139,7 @@
     "hearts": {
       "values": [
         "heartsToFill"
-      ],
-      "cheat": true
+      ]
     }
   }
 }

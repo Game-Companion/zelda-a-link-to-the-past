@@ -1,8 +1,8 @@
 const $ = (id) => document.getElementById(id);
 const FR = /^fr/i.test(navigator.language);
 const TEXT = FR
-  ? { fill: "Remplir", none: "Vos objets s'afficheront ici.", wait: "Fermez d'abord le menu ou le dialogue.", off: "Triches désactivées.", failed: "Changement refusé : ", full: "Vos cœurs sont déjà pleins." }
-  : { fill: "Refill", none: "Your items will show here.", wait: "Close the menu or the dialogue first.", off: "Cheats are off.", failed: "Change refused: ", full: "Your hearts are already full." };
+  ? { fill: "Remplir", none: "Vos objets s'afficheront ici.", wait: "Fermez d'abord le menu ou le dialogue.", failed: "Changement refusé : ", full: "Vos cœurs sont déjà pleins." }
+  : { fill: "Refill", none: "Your items will show here.", wait: "Close the menu or the dialogue first.", failed: "Change refused: ", full: "Your hearts are already full." };
 const DUNGEON = 7, OVERWORLD = 9, BOMBS = 3, BOTTLE = 15, FULL_REFILL = 160;
 const SHOVEL = 1;
 let now = null, bag = null, shape = "";
@@ -39,7 +39,7 @@ function say(text) {
 async function change(name, numbers) {
   if (!free()) return say(TEXT.wait);
   try { await game.change(name, numbers); } catch (error) {
-    say(error.code === "cheats-off" ? TEXT.off : TEXT.failed + error.message);
+    say(TEXT.failed + error.message);
   }
 }
 
