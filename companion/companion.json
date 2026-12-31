@@ -1,6 +1,8 @@
 {
   "api": 1,
   "name": "Zelda: A Link to the Past",
+  "version": "1.0.2",
+  "updates": "https://github.com/Game-Companion/zelda-a-link-to-the-past",
   "author": "neolao",
   "license": "MIT",
   "credits": "Addresses, item numbers and item box tiles from zelda3 by snesrev (MIT, https://github.com/snesrev/zelda3)",
